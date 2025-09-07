@@ -1,0 +1,57 @@
+// path: ./.vscode/launch.json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug FastAPI",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/api/app/main.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/api",
+            "env": {
+                "DATABASE_URL": "postgresql://postgres:postgres@localhost:5432/suny_bridge"
+            },
+            "justMyCode": false
+        },
+        {
+            "name": "Debug Next.js",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/web/node_modules/.bin/next",
+            "args": [
+                "dev"
+            ],
+            "cwd": "${workspaceFolder}/web",
+            "console": "integratedTerminal",
+            "env": {
+                "NEXT_PUBLIC_API_URL": "http://localhost:8000"
+            }
+        },
+        {
+            "name": "Run Tests",
+            "type": "python",
+            "request": "launch",
+            "module": "pytest",
+            "args": [
+                "api/app/tests",
+                "-v"
+            ],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "DATABASE_URL": "sqlite:///./test.db"
+            }
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Launch Full Stack",
+            "configurations": [
+                "Debug FastAPI",
+                "Debug Next.js"
+            ]
+        }
+    ]
+}
+

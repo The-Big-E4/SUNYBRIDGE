@@ -1,0 +1,36 @@
+// path: ./.vscode/snippets/python.json
+{
+    "FastAPI Route": {
+        "prefix": "fastapi-route",
+        "body": [
+            "@app.${1|get,post,put,delete|}(\"${2:/api/endpoint}\")",
+            "def ${3:function_name}(${4:request: RequestType}):",
+            "    \"\"\"${5:Description of the endpoint}\"\"\"",
+            "    try:",
+            "        ${6:# Implementation}",
+            "        return ${7:response}",
+            "    except Exception as e:",
+            "        raise HTTPException(status_code=500, detail=str(e))"
+        ],
+        "description": "FastAPI route template"
+    },
+    "SQLModel Query": {
+        "prefix": "sqlmodel-query",
+        "body": [
+            "${1:result} = session.exec(",
+            "    select(${2:Model}).where(${3:Model.field} == ${4:value})",
+            ").${5|first,all}()"
+        ],
+        "description": "SQLModel query template"
+    },
+    "Pydantic Model": {
+        "prefix": "pydantic-model",
+        "body": [
+            "class ${1:ModelName}(BaseModel):",
+            "    ${2:field}: ${3:str}",
+            "    ${4:optional_field}: Optional[${5:str}] = None"
+        ],
+        "description": "Pydantic model template"
+    }
+}
+

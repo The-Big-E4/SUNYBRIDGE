@@ -1,0 +1,36 @@
+// path: ./api/app/tests/fixtures/transcript_fsc_cs.txt
+FARMINGDALE STATE COLLEGE
+ACADEMIC TRANSCRIPT
+
+Student: John Smith
+ID: 12345678
+Program: Computer Science
+
+FALL 2022
+CIS 101 Introduction to Computer Information Systems 3.0 A
+MAT 125 Calculus I 4.0 B+
+ENG 101 English Composition I 3.0 A-
+PHY 131 General Physics I 4.0 B
+
+SPRING 2023
+CIS 120 Computer Programming I 4.0 A
+MAT 126 Calculus II 4.0 B
+ENG 102 English Composition II 3.0 A
+PHY 132 General Physics II 4.0 B-
+
+FALL 2023
+CIS 121 Computer Programming II 4.0 A-
+CIS 220 Data Structures 3.0 B+
+MAT 200 Discrete Mathematics 3.0 A
+STA 200 Statistics 3.0 B
+
+SPRING 2024
+CIS 230 Computer Organization 3.0 A
+CIS 240 Operating Systems 3.0 B+
+ECO 110 Principles of Economics 3.0 A-
+PSY 101 General Psychology 3.0 B
+
+Cumulative GPA: 3.45
+Total Credits: 45
+
+

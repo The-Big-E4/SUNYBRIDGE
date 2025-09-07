@@ -1,0 +1,68 @@
+// path: ./suny-bridge.code-workspace
+{
+    "folders": [
+        {
+            "name": "SUNY Bridge",
+            "path": "."
+        },
+        {
+            "name": "API",
+            "path": "./api"
+        },
+        {
+            "name": "Web",
+            "path": "./web"
+        },
+        {
+            "name": "Database",
+            "path": "./db"
+        }
+    ],
+    "settings": {
+        "python.defaultInterpreterPath": "./api/.venv/bin/python",
+        "typescript.preferences.importModuleSpecifier": "relative",
+        "editor.formatOnSave": true,
+        "files.exclude": {
+            "**/__pycache__": true,
+            "**/*.pyc": true,
+            "**/node_modules": true,
+            "**/.next": true,
+            "**/dist": true
+        }
+    },
+    "extensions": {
+        "recommendations": [
+            "ms-python.python",
+            "ms-python.pylint",
+            "ms-python.black-formatter",
+            "bradlc.vscode-tailwindcss",
+            "esbenp.prettier-vscode",
+            "ms-vscode.vscode-typescript-next",
+            "ms-azuretools.vscode-docker"
+        ]
+    },
+    "launch": {
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "name": "Debug FastAPI",
+                "type": "python",
+                "request": "launch",
+                "program": "${workspaceFolder}/api/app/main.py",
+                "console": "integratedTerminal",
+                "cwd": "${workspaceFolder}/api"
+            },
+            {
+                "name": "Debug Next.js",
+                "type": "node",
+                "request": "launch",
+                "program": "${workspaceFolder}/web/node_modules/.bin/next",
+                "args": [
+                    "dev"
+                ],
+                "cwd": "${workspaceFolder}/web"
+            }
+        ]
+    }
+}
+

@@ -1,0 +1,54 @@
+// path: ./.vscode/snippets/typescript.json
+{
+    "React Component": {
+        "prefix": "react-component",
+        "body": [
+            "'use client'",
+            "",
+            "import React from 'react'",
+            "",
+            "interface ${1:ComponentName}Props {",
+            "  ${2:prop}: ${3:string}",
+            "}",
+            "",
+            "export default function ${1:ComponentName}({ ${2:prop} }: ${1:ComponentName}Props) {",
+            "  return (",
+            "    <div>",
+            "      ${4:// Component content}",
+            "    </div>",
+            "  )",
+            "}"
+        ],
+        "description": "React component template"
+    },
+    "Next.js API Route": {
+        "prefix": "nextjs-api",
+        "body": [
+            "import { NextRequest, NextResponse } from 'next/server'",
+            "",
+            "export async function ${1|GET,POST,PUT,DELETE|}(request: NextRequest) {",
+            "  try {",
+            "    ${2:// Implementation}",
+            "    return NextResponse.json(${3:data})",
+            "  } catch (error) {",
+            "    return NextResponse.json(",
+            "      { error: 'Internal Server Error' },",
+            "      { status: 500 }",
+            "    )",
+            "  }",
+            "}"
+        ],
+        "description": "Next.js API route template"
+    },
+    "Tailwind Card": {
+        "prefix": "tailwind-card",
+        "body": [
+            "<div className=\"bg-white rounded-lg shadow-md p-6\">",
+            "  <h2 className=\"text-xl font-semibold mb-4\">${1:Title}</h2>",
+            "  <p className=\"text-gray-600\">${2:Content}</p>",
+            "</div>"
+        ],
+        "description": "Tailwind CSS card component"
+    }
+}
+
